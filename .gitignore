@@ -1,0 +1,9 @@
+android-sdk/
+cmdline-tools/
+*.zip
+*.jar
+.gradle/
+build/
+app/build/
+local.properties
+gradle-8.7/
